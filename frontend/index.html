@@ -1,0 +1,352 @@
+<!doctype html>
+
+<html lang="en"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <meta name="theme-color" content="#0b1020"> <title>neuron. — Learn AI by exploring</title> <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)"> <link href="[https://fonts.googleapis.com/css2?family=DM+Sans\:wght@400;500;600;700&family=Manrope\:wght@400;500;600;700;800&display=swap](https://fonts.googleapis.com/css2?family=DM+Sans\:wght@400;500;600;700\&family=Manrope\:wght@400;500;600;700;800\&display=swap)" rel="stylesheet"> <link rel="stylesheet" href="style.css"> </head>
+
+<body> <div class="shell">
+
+<aside class="sidebar" id="sidebar">
+<a class="brand" data-page="home">
+<span class="brand-mark"><i></i><i></i><i></i></span>neuron<span class="dot">.</span>
+</a>
+<div class="nav-caption">YOUR WORKSPACE</div>
+<nav>
+<button class="nav active" data-page="home">⌂ <span>Home</span></button>
+<button class="nav" data-page="learn">◈ <span>Learn</span></button>
+<button class="nav" data-page="build">⌘ <span>Build</span></button>
+<button class="nav" data-page="experiment">↗ <span>Experiment</span></button>
+</nav>
+<div class="sidebar-bottom">
+<div class="side-tip">
+<b>New to neural networks?</b>
+<p>Start with the basics. No coding experience needed.</p>
+<button class="link" data-page="learn">Start learning →</button>
+</div>
+<small><i class="green-dot"></i> Learning lab <span>v1.0</span></small>
+</div>
+</aside>
+
+<main>
+<header class="topbar">
+<button class="mobile-menu" id="menuToggle">☰</button>
+<div class="crumb">Workspace <span>/</span> <b id="crumb">Home</b></div>
+<div class="top-right">
+<span class="pill"><i></i> Beginner friendly</span>
+<span class="avatar">N</span>
+</div>
+</header>
+
+<!-- HOME PAGE -->
+
+<section class="page active" id="page-home">
+<div class="hero">
+<div>
+<div class="eyebrow">YOUR AI LEARNING SPACE</div>
+<h1>Big ideas.<br><em>One neuron</em><br>at a time.</h1>
+<p class="hero-copy">Discover how neural networks learn, build your own, and see what happens when you experiment. No experience needed.</p>
+<div class="actions">
+<button class="primary" data-page="learn">Start learning <b>→</b></button>
+<button class="quiet" data-page="build">▷ \&nbsp;Explore the network</button>
+</div>
+</div>
+
+<div class="hero-art">
+<div class="art-labels"><span>INPUT</span><span>HIDDEN</span><span>OUTPUT</span></div>
+<svg viewBox="0 0 500 310" aria-label="Connected neural network">
+<g class="wires">
+<path d="M60 60L230 45 M60 60L230 155 M60 60L230 265 M60 155L230 45 M60 155L230 155 M60 155L230 265 M60 250L230 45 M60 250L230 155 M60 250L230 265 M230 45L430 155 M230 155L430 155 M230 265L430 155"/>
+</g>
+<g class="node in">
+<circle cx="60" cy="60" r="17"/>
+<circle cx="60" cy="155" r="17"/>
+<circle cx="60" cy="250" r="17"/>
+</g>
+<g class="node mid">
+<circle cx="230" cy="45" r="18"/>
+<circle cx="230" cy="155" r="18"/>
+<circle cx="230" cy="265" r="18"/>
+</g>
+<g class="node out"><circle cx="430" cy="155" r="22"/></g>
+</svg>
+<div class="art-caption"><i></i> A tiny network, learning something new</div>
+</div>
+</div>
+
+<div class="section-head">
+<div><div class="eyebrow">PICK YOUR NEXT STEP</div><h2>Where would you like to begin?</h2></div>
+<small>Learn at your own pace</small>
+</div>
+
+<div class="paths">
+<article class="path-card lavender">
+<div class="card-meta"><span>✳</span><small>START HERE</small></div>
+<h3>Learn the basics</h3>
+<p>Get to know neurons, layers, and how a network learns — with simple explanations and visuals.</p>
+<button class="link" data-page="learn">Explore lessons →</button>
+<b class="watermark">01</b>
+</article>
+<article class="path-card blue">
+<div class="card-meta"><span>⌘</span><small>GET CREATIVE</small></div>
+<h3>Build a network</h3>
+<p>Arrange layers and neurons. Watch your very own neural network take shape.</p>
+<button class="link" data-page="build">Open network builder →</button>
+<b class="watermark">02</b>
+</article>
+<article class="path-card peach">
+<div class="card-meta"><span>↗</span><small>LEARN BY DOING</small></div>
+<h3>Run an experiment</h3>
+<p>Train a real model on sample data and see how it gets better with practice.</p>
+<button class="link" data-page="experiment">Try an experiment →</button>
+<b class="watermark">03</b>
+</article>
+</div>
+
+<div class="welcome-banner">
+<span>✦</span>
+<div><b>Curiosity is your only prerequisite.</b><p>We'll introduce technical terms as you need them. You don't have to know everything to get started.</p></div>
+<button class="outline" data-page="learn">Let's go →</button>
+</div>
+</section>
+
+<!-- LEARN PAGE -->
+
+<section class="page" id="page-learn">
+<div class="page-intro">
+<div class="eyebrow">LEARN · THE FOUNDATIONS</div>
+<h1>Let's start with <em>the basics.</em></h1>
+<p class="hero-copy">A neural network is less mysterious than it sounds. We'll build the idea one small piece at a time.</p>
+</div>
+
+<div class="learn-layout">
+<aside class="lesson-list">
+<div class="list-title">YOUR FIRST LESSONS <span id="lessonProgress">01 / 04</span></div>
+<button class="lesson-tab selected" data-lesson="0"><b>01</b><span>What is a neural network?<small>The big picture</small></span></button>
+<button class="lesson-tab" data-lesson="1"><b>02</b><span>Meet a neuron<small>Inputs, weights & bias</small></span></button>
+<button class="lesson-tab" data-lesson="2"><b>03</b><span>Layers work together<small>Passing information</small></span></button>
+<button class="lesson-tab" data-lesson="3"><b>04</b><span>How does it learn?<small>Learning from mistakes</small></span></button>
+<div class="lesson-note">✦ Take your time. There are no tests here — just ideas to explore.</div>
+</aside>
+
+<article class="lesson-content">
+<div class="lesson-meta">LESSON <b id="lessonNum">01</b><span>◷ 3 min read</span></div>
+<h2 id="lessonTitle">What is a neural network?</h2>
+<p class="lesson-lead" id="lessonLead">A neural network is a computer system that learns patterns from examples — a little like how we learn from experience.</p>
+<div class="lesson-visual">
+<small id="visualLabel">A NETWORK, AT A GLANCE</small>
+<div class="mini-network">
+<div class="mini-col"><i></i><i></i><i></i><small>INPUT</small></div>
+<span class="dotted">············</span>
+<div class="mini-col middle"><i></i><i></i><i></i><small>HIDDEN</small></div>
+<span class="dotted">············</span>
+<div class="mini-col output"><i></i><small>OUTPUT</small></div>
+</div>
+<p id="visualCaption">Information moves from left to right, layer by layer.</p>
+</div>
+<div class="lesson-explain" id="lessonExplain">
+<p>Imagine showing a computer hundreds of pictures of cats and dogs. Instead of writing every rule yourself, you give it examples. The network gradually discovers patterns that help it tell them apart.</p>
+<p><b>Learn from examples, then use what you've learned.</b></p>
+</div>
+<div class="takeaway">
+<span>✦</span>
+<div><small>THE BIG TAKEAWAY</small><p id="takeawayText">A neural network learns patterns from examples. It doesn't need you to write every rule by hand.</p></div>
+</div>
+<div class="lesson-controls">
+<button class="quiet" id="prevLesson" disabled>← Previous</button>
+<button class="primary" id="nextLesson">Next lesson →</button>
+</div>
+</article>
+</div>
+</section>
+
+<!-- BUILD PAGE -->
+
+<section class="page" id="page-build">
+<div class="page-intro">
+<div class="eyebrow">BUILD · YOUR FIRST NETWORK</div>
+<h1>Make it <em>your own.</em></h1>
+<p class="hero-copy">A network is made of layers. Start with this simple one, then change it and watch what happens.</p>
+</div>
+
+<div class="builder-grid">
+<div class="panel controls">
+<div class="panel-head"><div><small>NETWORK SETTINGS</small><h3>Your architecture</h3></div><span class="soft-pill">Easy mode</span></div>
+<div class="control">
+<label>Input neurons <small>AUTO-SET FROM DATA</small></label>
+<div class="fixed"><b id="inputCount">4</b><span id="inputFeatureHint">Features from the selected dataset</span></div>
+</div>
+<div class="control">
+<label>Hidden layers <strong id="layerCount">1</strong></label>
+<input id="hiddenLayers" type="range" min="1" max="3" value="1">
+<div class="range-label"><span>1 layer</span><span>3 layers</span></div>
+</div>
+<div id="neuronControls"></div>
+<div class="control">
+<label>Output neurons</label>
+<div class="fixed"><b>1</b><span>One prediction: class 0 or class 1</span></div>
+</div>
+<button class="primary wide" id="resetNetwork">Reset starter network</button>
+</div>
+
+<div class="panel network-panel">
+<div class="panel-head"><div><small>LIVE PREVIEW</small><h3>Your neural network</h3></div><span class="live"><i></i> LIVE</span></div>
+<div class="network-stage"><svg id="networkSvg" viewBox="0 0 700 340" role="img" aria-label="Live network architecture"></svg></div>
+<div class="legend"><span><i class="legend-in"></i>Input</span><span><i class="legend-mid"></i>Hidden</span><span><i class="legend-out"></i>Output</span></div>
+<div class="architecture-readout">
+<div><small>YOUR ARCHITECTURE</small><b id="architectureText">4 → 6 → 1</b></div>
+<div><small>TOTAL NEURONS</small><b id="totalNeurons">11</b></div>
+</div>
+</div>
+</div>
+
+<div class="hint">✦ <p><b>What are hidden layers?</b> They're the parts of the network that find useful patterns between the input and the final answer. More layers aren't automatically better!</p></div>
+<div class="next-banner">
+<div><b>Ready to see your network learn?</b><p>Take this architecture into the experiment lab.</p></div>
+<button class="primary" data-page="experiment">Go to experiments →</button>
+</div>
+</section>
+
+<!-- EXPERIMENT PAGE -->
+
+<section class="page" id="page-experiment">
+<div class="page-intro">
+<div class="eyebrow">EXPERIMENT · WATCH IT LEARN</div>
+<h1>Learning takes <em>practice.</em></h1>
+<p class="hero-copy">Let's train a small network to recognise patterns in banknote data. Start with the recommended settings.</p>
+</div>
+
+<div class="experiment-grid">
+<div class="panel controls">
+<div class="panel-head"><div><small>YOUR FIRST EXPERIMENT</small><h3>Let's train a model</h3></div><span class="soft-pill">Guided</span></div>
+
+<div class="friendly-note">✳ <p>Think of training like practice. The network makes predictions, checks how far off it was, and adjusts to do a little better next time.</p></div>
+
+<div class="dataset-box">
+<div class="dataset-box-head">
+<div><small>STEP 1 · CHOOSE YOUR DATA</small><b>What should your network learn from?</b></div>
+<span class="dataset-ready" id="datasetReady">DEFAULT READY</span>
+</div>
+<div class="dataset-choice-row">
+<button type="button" class="dataset-choice active" id="useDefaultDataset">◉ Use sample dataset</button>
+<button type="button" class="dataset-choice" id="showUploadDataset">＋ Upload my CSV</button>
+</div>
+<p class="dataset-description" id="datasetDescription">Banknote Authentication · 1,372 rows · 4 numerical features. This sample is ready to use.</p>
+
+<div class="upload-area" id="uploadArea" hidden>
+<label class="file-picker" for="datasetFile"><span>＋</span><b>Choose a CSV file</b><small>CSV only · up to 5 MB · at least 10 rows</small></label>
+<input id="datasetFile" type="file" accept=".csv,text/csv" hidden>
+<div class="selected-file" id="selectedFile">No file selected</div>
+<button type="button" class="small-action" id="uploadButton">Upload and preview</button>
+</div>
+
+<div class="dataset-config" id="datasetConfig" hidden>
+<div class="control"><label for="targetColumn">What should the model predict?</label><select id="targetColumn"></select></div>
+<div class="control"><label>Which columns should it use as clues?</label><div class="feature-checks" id="featureColumns"></div></div>
+<button type="button" class="small-action" id="applyDatasetButton">Use this dataset</button>
+</div>
+
+<div class="dataset-preview" id="datasetPreview" hidden>
+<b>Quick preview</b>
+<div class="preview-table-wrap"><table id="previewTable"></table></div>
+</div>
+<p class="dataset-message" id="datasetMessage" aria-live="polite"></p>
+</div>
+
+<div class="control">
+<label>Network architecture</label>
+<div class="arch-chip"><b id="experimentArchitecture">4 → 6 → 1</b><button data-page="build">Change</button></div>
+</div>
+
+<div class="control">
+<label for="activation">How should neurons activate?</label>
+<select id="activation">
+<option value="relu">ReLU — a good starting point</option>
+<option value="tanh">Tanh — smooth and balanced</option>
+<option value="sigmoid">Sigmoid — outputs between 0 and 1</option>
+<option value="leaky_relu">Leaky ReLU — a ReLU variation</option>
+</select>
+<small class="field-hint">Not sure? Keep ReLU for now.</small>
+</div>
+
+<div class="advanced-toggle"><button id="advancedToggle" aria-expanded="false">⚙ Advanced settings <span>＋</span></button></div>
+
+<div id="advancedFields" hidden>
+<div class="control">
+<label for="epochs">Practice rounds (epochs)</label>
+<input type="number" id="epochs" min="100" max="20000" step="100" value="3000">
+</div>
+<div class="control">
+<label for="learningRate">Learning speed</label>
+<input type="number" id="learningRate" min="0.001" max="1" step="0.01" value="0.1">
+</div>
+</div>
+
+<button class="primary wide" id="trainButton">▶  Train my network</button>
+
+<p class="api-status" id="apiStatus"><i></i> Waiting for your first experiment</p>
+</div>
+
+<div class="panel results-panel">
+<div class="panel-head">
+<div><small>YOUR RESULTS</small><h3>See the progress</h3></div>
+<span class="result-state" id="resultState">NOT STARTED</span>
+</div>
+
+<div class="empty-results" id="emptyResults">
+<div class="empty-icon">↗</div>
+<h4>Your network is ready to learn.</h4>
+<p>Press <b>Train my network</b> and we'll show you how it improves.</p>
+</div>
+
+<div id="resultsContent" hidden>
+<div class="metrics">
+
+<!-- NEW: TRAINING ACCURACY -->
+
+<div class="metric">
+<small>TRAINING ACCURACY</small>
+<b id="trainingAccuracy">—</b>
+<span>Performance on training data</span>
+</div>
+
+<!-- EXISTING: TEST ACCURACY -->
+
+<div class="metric">
+<small>TEST ACCURACY</small>
+<b id="testAccuracy">—</b>
+<span>How often predictions were right</span>
+</div>
+
+<!-- EXISTING: FINAL LOSS -->
+
+<div class="metric">
+<small>FINAL LOSS</small>
+<b id="finalLoss">—</b>
+<span>How much error remained</span>
+</div>
+
+</div>
+
+<div class="chart-box">
+<div class="chart-title"><b>Learning curve</b><span>Lower loss usually means better learning</span></div>
+<canvas id="lossChart" height="160"></canvas>
+</div>
+
+<div class="result-message" id="resultMessage"></div>
+</div>
+</div>
+</div>
+
+<div class="hint">✦ <p><b>What is loss?</b> Loss is a number that describes how far the network's predictions are from the correct answers. During training, we want it to go down.</p></div>
+</section>
+
+<footer>
+<span>neuron<span class="dot">.</span> <small>Made for curious minds.</small></span>
+<span>Learn by exploring · Built with Python & JavaScript</span>
+</footer>
+</main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
